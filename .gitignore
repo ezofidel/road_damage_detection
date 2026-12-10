@@ -1,0 +1,8 @@
+﻿Cracks-and-Potholes-in-Road-Images-Dataset/
+__pycache__/
+*.zip
+*.rar
+*.npy
+.env
+.venv/mail_local.py
+!artifacts/train_pos_ratio.npy

@@ -1,0 +1,2 @@
+﻿photos,patch_threshold,train_positive_prior,alarm_threshold_percent,true_alarm_count,predicted_alarm_count,ambiguous_alarm_count,TN,FP,FN,TP,accuracy,precision,recall,F1
+447,0.2757666791079435,0.03649612656623674,25.0,1,2,103,445,1,0,1,0.9977628635346756,0.5,1.0,0.6666666666666666

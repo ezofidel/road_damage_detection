@@ -1,0 +1,5 @@
+Model,Optimal_Threshold,Accuracy,Precision,Recall,F1-Score,ROC-AUC
+SVM (RBF),0.0291,0.8405,0.1692,0.8985,0.2847,0.9425
+Random Forest,0.0329,0.7427,0.1097,0.8824,0.1951,0.8945
+HistGradientBoosting,0.0286,0.7943,0.1346,0.8881,0.2338,0.9197
+KNN (k=7),0.0161,0.7597,0.1149,0.8651,0.2028,0.8872

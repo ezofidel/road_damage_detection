@@ -6,3 +6,5 @@ __pycache__/
 .env
 .venv/mail_local.py
 !artifacts/train_pos_ratio.npy
+mail_local.py
+.venv/
